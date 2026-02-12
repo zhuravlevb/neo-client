@@ -1,0 +1,17 @@
+{
+  "defaultHomeserver": 0,
+  "homeserverList": ["postsovok.ru"],
+  "allowCustomHomeservers": false,
+
+  "featuredCommunities": {
+    "openAsDefault": false,
+    "spaces": [],
+    "rooms": [],
+    "servers": ["postsovok.ru"]
+  },
+
+  "hashRouter": {
+    "enabled": false,
+    "basename": "/app"
+  }
+}
